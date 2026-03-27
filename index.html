@@ -438,26 +438,3 @@
     </script>
 </body>
 </html>
-```
-
-### Penjelasan Perubahan:
-
-1.  **Perbaikan Parsing JSON (`sendMessage` function):**
-    *   Sebelumnya kode mungkin langsung menampilkan seluruh objek JSON.
-    *   Sekarang, kode mengecek `data.data.response`. Jika ditemukan, hanya teks jawabannya yang ditampilkan. Ini membuat balasan AI terlihat rapi seperti percakapan manusia.
-
-2.  **Desain UI/UX (Sesuai Gambar):**
-    *   **Landing Page:** Menggunakan layout tengah dengan judul besar "VysCodex" yang memiliki efek gradasi warna ungu/pink.
-    *   **Background:** Animasi kode jatuh (matrix style) dengan warna ungu gelap agar tidak mengganggu teks tapi tetap memberi kesan "tech".
-    *   **Glassmorphism:** Panel artikel dan kotak chat menggunakan efek kaca buram (`backdrop-filter: blur`) yang modern.
-    *   **Responsif:** Tampilan akan menyesuaikan secara otomatis jika dibuka di HP (kolom artikel menjadi satu baris, ukuran font menyesuaikan).
-
-3.  **Konten Artikel:**
-    *   Menambahkan bagian `<section id="about">` yang berisi penjelasan detail tentang apa itu VysCodex, fitur-fiturnya, dan kutipan inspiratif. Ini memenuhi permintaan Anda untuk "isi yang banyak".
-
-4.  **Chat Interface:**
-    *   Chat muncul sebagai modal (popup) overlay yang halus.
-    *   Pesan user berwarna gradasi ungu, pesan AI berwarna transparan gelap.
-    *   Ada indikator "Online" dan animasi loading saat AI berpikir.
-
-Silakan coba jalankan file ini. Tampilannya sekarang jauh lebih profesional dan fungsional!
